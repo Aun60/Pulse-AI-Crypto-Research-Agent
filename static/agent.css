@@ -1,0 +1,124 @@
+.back-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 13px;
+}
+.back-link:hover { color: var(--accent); }
+
+.agent-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+@media (max-width: 800px) {
+  .agent-main { grid-template-columns: 1fr; }
+}
+
+.chat-panel, .trace-panel {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  min-height: 480px;
+}
+
+.chat-log {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.msg {
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  max-width: 90%;
+}
+.msg.user {
+  align-self: flex-end;
+  background: var(--accent);
+  color: #1a1200;
+}
+.msg.agent {
+  align-self: flex-start;
+  background: #0F1424;
+  border: 1px solid var(--card-border);
+  color: var(--text-primary);
+  white-space: pre-wrap;
+}
+.msg.pending { color: var(--text-secondary); font-style: italic; }
+
+.chat-form {
+  display: flex;
+  gap: 8px;
+  padding: 16px;
+  border-top: 1px solid var(--card-border);
+}
+.chat-form input {
+  flex: 1;
+  background: #0F1424;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: var(--text-primary);
+  font-size: 14px;
+}
+.chat-form button {
+  background: var(--accent);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trace-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--card-border);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+.trace-header .dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--gain);
+  box-shadow: 0 0 8px var(--gain);
+}
+
+.trace-log { padding: 16px 20px; overflow-y: auto; flex: 1; font-size: 13px; }
+.trace-empty { color: var(--text-secondary); font-style: italic; }
+
+.trace-step {
+  border-left: 2px solid var(--accent);
+  padding: 6px 0 6px 12px;
+  margin-bottom: 12px;
+}
+.trace-step .tool-name {
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--accent);
+  font-weight: 600;
+}
+.trace-step .tool-args {
+  color: var(--text-secondary);
+  font-size: 12px;
+  margin: 2px 0;
+}
+.trace-step .tool-result {
+  color: var(--text-primary);
+  font-size: 12px;
+  margin-top: 4px;
+  white-space: pre-wrap;
+}

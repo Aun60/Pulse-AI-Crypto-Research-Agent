@@ -1,0 +1,9 @@
+.env
+venv/
+env/
+__pycache__/
+*.pyc
+.vercel
+.DS_Store
+# Legacy generated vector DB is not used by the Vercel-friendly runtime
+agent/chroma_db/

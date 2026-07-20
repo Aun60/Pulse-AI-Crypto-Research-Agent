@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse — Live Crypto Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="agent-widget.css">
+</head>
+<body>
+
+<div class="ticker-wrap">
+  <div class="ticker-track" id="tickerTrack">Loading market data…</div>
+</div>
+
+<header class="hero">
+  <h1>PULSE<span class="accent">.</span></h1>
+  <p class="subtitle">Real-time crypto tracker, powered by AI</p>
+  <a href="/agent.html" class="back-link">Ask the research agent &rarr;</a>
+</header>
+
+<main>
+  <section class="insights-panel">
+    <div class="insights-header">
+      <span class="dot"></span> AI MARKET ANALYSIS
+    </div>
+    <p id="insightsText" class="insights-text">Analyzing market data…</p>
+  </section>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search coins by name or symbol..." autocomplete="off">
+    <span class="search-count" id="searchCount"></span>
+  </div>
+
+  <section class="coins-grid" id="coinsGrid"></section>
+  <p class="no-results" id="noResults" style="display:none;">No coins match your search.</p>
+</main>
+
+<footer>
+  <p>Developed by <strong>Aun Ali Kazi</strong></p>
+</footer>
+
+<!-- Modal -->
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modalClose">&times;</button>
+    <div id="modalContent" class="modal-content">Loading…</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="agent-widget.js"></script>
+</body>
+</html>

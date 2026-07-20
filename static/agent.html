@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse AI — Research Agent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="agent.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>PULSE<span class="accent">.</span> AI</h1>
+  <p class="subtitle">Ask about any coin — the agent decides which tools it needs</p>
+  <a href="/" class="back-link">&larr; Back to dashboard</a>
+</header>
+
+<main class="agent-main">
+  <section class="chat-panel">
+    <div id="chatLog" class="chat-log"></div>
+    <form id="chatForm" class="chat-form">
+      <input type="text" id="chatInput" placeholder="e.g. Is Ethereum more volatile than Bitcoin right now?" autocomplete="off">
+      <button type="submit">Ask</button>
+    </form>
+  </section>
+
+  <aside class="trace-panel">
+    <div class="trace-header"><span class="dot"></span> AGENT TRACE</div>
+    <div id="traceLog" class="trace-log">
+      <p class="trace-empty">Tool calls will appear here as the agent reasons through your question.</p>
+    </div>
+  </aside>
+</main>
+
+<script src="agent.js"></script>
+</body>
+</html>
