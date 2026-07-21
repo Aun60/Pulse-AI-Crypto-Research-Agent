@@ -258,13 +258,3 @@ footer strong { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   .ticker-track, .dot { animation: none; }
 }
-/* --- Link to the AI research agent page --- */
-.hero .back-link {
-  display: inline-block;
-  margin-top: 12px;
-  color: var(--accent);
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-}
-.hero .back-link:hover { text-decoration: underline; }
