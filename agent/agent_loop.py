@@ -219,7 +219,7 @@ from agent.tools import TOOL_FUNCTIONS, TOOL_SCHEMAS
 load_dotenv()
 
 GROQ_KEY = os.getenv("GROQ_API_KEY")
-MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 MAX_ITERATIONS = 6
 MAX_RETRIES_PER_CALL = 2  # how many times to retry a single failed API call
 

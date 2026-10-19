@@ -37,6 +37,8 @@ app = FastAPI(title="Pulse AI -- Crypto Dashboard + Research Agent")
 
 GROQ_KEY = os.getenv("GROQ_API_KEY")
 
+MODEL= os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
+
 # --- Insights cache (unchanged from original Pulse) ---
 _insights_cache = {"insight": None, "time": 0}
 INSIGHTS_TTL = 300
@@ -79,7 +81,7 @@ def get_insights():
         + "\n".join(summary_lines)
     )
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model=MODEL,
         messages=[{"role": "user", "content": prompt}],
     )
     insight = response.choices[0].message.content

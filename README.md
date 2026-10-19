@@ -203,7 +203,7 @@ Create a local `.env` file:
 
 ```text
 GROQ_API_KEY=your_key_here
-GROQ_MODEL=llama-3.3-70b-versatile
+GROQ_MODEL=openai/gpt-oss-120b
 ```
 
 `GROQ_MODEL` is optional if the default model is available. Configure the same variables in the deployment platform. Never commit `.env` or API keys.
